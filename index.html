@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Min Presentationssida – Tillgänglighet</title>
+
+<style>
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+line-height:1.6;
+background:#f5f7fa;
+color:#222;
+}
+
+header{
+background:#0f172a;
+color:white;
+padding:20px;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover,
+nav a:focus{
+text-decoration:underline;
+}
+
+main{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+section{
+margin-bottom:60px;
+}
+
+h2{
+margin-bottom:15px;
+}
+
+.profile{
+display:flex;
+gap:25px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.profile img{
+width:180px;
+border-radius:10px;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+button{
+background:#2563eb;
+color:white;
+border:none;
+padding:10px 16px;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:focus{
+outline:3px solid black;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+ul{
+margin-left:20px;
+margin-top:10px;
+}
+
+@media(max-width:600px){
+
+nav ul{
+flex-direction:column;
+}
+
+.profile{
+flex-direction:column;
+align-items:flex-start;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Min Presentationssida</h1>
+
+<nav aria-label="Huvudnavigation">
+<ul>
+<li><a href="#om">Om mig</a></li>
+<li><a href="#projekt">Projekt</a></li>
+<li><a href="#wcag">WCAG & ARIA</a></li>
+<li><a href="#test">Tillgänglighetstest</a></li>
+<li><a href="#reflektion">Reflektion</a></li>
+<li><a href="#kontakt">Kontakt</a></li>
+</ul>
+</nav>
+
+</header>
+
+<main>
+
+<section id="om">
+
+<h2>Om mig</h2>
+
+<div class="profile">
+
+<img src="profile.jpg" alt="Porträttbild på webbplatsens skapare">
+
+<p>
+Hej! Jag studerar webbutveckling och är intresserad av frontend,
+användarvänlighet och tillgänglig webbdesign. Den här sidan är skapad
+för att visa hur en webbplats kan göras mer tillgänglig genom att
+följa riktlinjer för tillgänglighet.
+</p>
+
+</div>
+
+</section>
+
+<section id="projekt">
+
+<h2>Mina projekt</h2>
+
+<div class="projects">
+
+<article class="card">
+<h3>Portfolio webbplats</h3>
+<p>En personlig webbplats byggd med HTML och CSS.</p>
+</article>
+
+<article class="card">
+<h3>Tillgänglighetsanalys</h3>
+<p>Ett projekt där jag analyserade en webbplats enligt WCAG.</p>
+</article>
+
+</div>
+
+</section>
+
+<section id="wcag">
+
+<h2>WCAG och ARIA</h2>
+
+<h3>WCAG</h3>
+
+<p>
+WCAG (Web Content Accessibility Guidelines) är internationella
+riktlinjer för hur webbplatser ska utformas för att vara
+tillgängliga för alla användare. Riktlinjerna utvecklas av
+World Wide Web Consortium (W3C).
+</p>
+
+<p>WCAG bygger på fyra grundprinciper:</p>
+
+<ul>
+<li><strong>Perceivable</strong> – innehåll ska kunna uppfattas av användaren.</li>
+<li><strong>Operable</strong> – webbplatsen ska kunna användas med exempelvis tangentbord.</li>
+<li><strong>Understandable</strong> – information och navigation ska vara tydlig.</li>
+<li><strong>Robust</strong> – webbplatsen ska fungera med olika hjälpmedel.</li>
+</ul>
+
+<h3>ARIA</h3>
+
+<p>
+ARIA (Accessible Rich Internet Applications) används för att göra
+dynamiska webbgränssnitt mer tillgängliga. ARIA ger extra information
+till hjälpmedel som skärmläsare.
+</p>
+
+<p>Exempel på ARIA i denna sida:</p>
+
+<ul>
+<li>aria-label i navigationen</li>
+<li>aria-live när innehåll ändras via JavaScript</li>
+</ul>
+
+</section>
+
+<section id="test">
+
+<h2>Tillgänglighetstest</h2>
+
+<h3>Verktyg</h3>
+
+<p>
+För att testa tillgängligheten användes verktyget Lighthouse i Google Chrome.
+</p>
+
+<h3>Identifierade problem</h3>
+
+<ul>
+<li>Kontrasten mellan text och bakgrund var för låg.</li>
+<li>Rubrikstrukturen var inte korrekt.</li>
+<li>Navigationen använde inte semantiska HTML-element.</li>
+</ul>
+
+<h3>Genomförda förbättringar</h3>
+
+<ul>
+<li>Färger ändrades för bättre kontrast.</li>
+<li>Rubriker organiserades i rätt ordning.</li>
+<li>Semantiska element som header, nav och main användes.</li>
+</ul>
+
+<h3>Resultat efter förbättring</h3>
+
+<p>
+Efter förbättringarna ökade tillgängligheten i Lighthouse-testet
+från cirka 70 till över 90 poäng. Sidan fungerar nu bättre
+med skärmläsare och tangentbordsnavigation.
+</p>
+
+</section>
+
+<section id="reflektion">
+
+<h2>Juridiska och etiska aspekter</h2>
+
+<h3>Juridiskt perspektiv</h3>
+
+<p>
+I många länder finns lagar som kräver att digitala tjänster
+ska vara tillgängliga. I Sverige finns lagen om tillgänglighet
+till digital offentlig service som innebär att myndigheters
+webbplatser måste följa riktlinjer som WCAG.
+</p>
+
+<h3>Etiskt perspektiv</h3>
+
+<p>
+Tillgänglighet handlar inte bara om lagkrav utan också om
+inkludering. Om en webbplats inte är tillgänglig kan personer
+med funktionsnedsättningar ha svårt att använda den.
+Genom att följa riktlinjer för tillgänglighet kan fler
+människor ta del av information och digitala tjänster.
+</p>
+
+</section>
+
+<section id="kontakt">
+
+<h2>Kontakt</h2>
+
+<p>Klicka på knappen för att visa min e-postadress.</p>
+
+<button aria-label="Visa e-postadress" onclick="showEmail()">
+Visa e-post
+</button>
+
+<p id="email" aria-live="polite"></p>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>© 2026 Min portfolio</p>
+
+</footer>
+
+<script>
+
+function showEmail(){
+
+document.getElementById("email").textContent =
+"liliannasobocinska00@gmail.com";
+
+}
+
+</script>
+
+</body>
+</html>
